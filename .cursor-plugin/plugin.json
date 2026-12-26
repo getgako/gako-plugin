@@ -1,0 +1,31 @@
+{
+  "name": "gako",
+  "displayName": "Gako",
+  "version": "1.0.0",
+  "description": "Set up cold email for your firm by talking to your agent. You approve the emails and press Start.",
+  "author": {
+    "name": "Gako",
+    "email": "lin@getgako.com"
+  },
+  "homepage": "https://getgako.com/agents",
+  "license": "MIT",
+  "keywords": [
+    "cold email",
+    "sales",
+    "outreach",
+    "small business"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": {
+    "gako": {
+      "url": "https://getgako.com/mcp",
+      "auth": {
+        "CLIENT_ID": "gako-for-cursor",
+        "scopes": [
+          "gako:read",
+          "gako:setup"
+        ]
+      }
+    }
+  }
+}

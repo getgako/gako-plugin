@@ -1,0 +1,11 @@
+{
+  "name": "gako",
+  "version": "1.0.0",
+  "description": "Set up cold email for your firm by talking to your agent. You approve the emails and press Start.",
+  "mcpServers": {
+    "gako": {
+      "httpUrl": "https://getgako.com/mcp",
+      "oauth": { "enabled": true, "clientId": "gako-for-gemini-cli", "scopes": ["gako:read", "gako:setup"] }
+    }
+  }
+}

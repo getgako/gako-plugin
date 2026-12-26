@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gako",
+  "displayName": "Gako",
+  "version": "1.0.0",
+  "description": "Set up cold email for your firm by talking to your agent. It drafts, you approve the emails and press Start on getgako.com.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": ["Set me up on Gako.", "How are my Gako campaigns doing?", "Why is nothing going out this week?"],
+  "author": { "name": "Gako", "url": "https://getgako.com" },
+  "homepage": "https://getgako.com/agents",
+  "license": "MIT",
+  "keywords": ["cold email", "sales", "outreach"]
+}
